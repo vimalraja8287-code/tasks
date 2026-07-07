@@ -1,0 +1,22 @@
+.card{
+  background-color: beige;
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  margin: 30px;
+  border-style: solid;
+  display: inline-block;
+  font-family: sans-serif;
+}
+
+.img{
+  width: 300px;
+  border-style: solid;
+}
+
+.btn{
+  background-color:lightblue;
+ 
+  padding: 10px;
+  font-family: sans-serif;
+}
